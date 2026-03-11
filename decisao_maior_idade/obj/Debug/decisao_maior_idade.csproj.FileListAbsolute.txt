@@ -1,0 +1,7 @@
+C:\Users\to060\Desktop\Projetos\decisao_maior_idade\decisao_maior_idade\bin\Debug\decisao_maior_idade.exe.config
+C:\Users\to060\Desktop\Projetos\decisao_maior_idade\decisao_maior_idade\bin\Debug\decisao_maior_idade.exe
+C:\Users\to060\Desktop\Projetos\decisao_maior_idade\decisao_maior_idade\bin\Debug\decisao_maior_idade.pdb
+C:\Users\to060\Desktop\Projetos\decisao_maior_idade\decisao_maior_idade\obj\Debug\decisao_maior_idade.csproj.AssemblyReference.cache
+C:\Users\to060\Desktop\Projetos\decisao_maior_idade\decisao_maior_idade\obj\Debug\decisao_maior_idade.csproj.CoreCompileInputs.cache
+C:\Users\to060\Desktop\Projetos\decisao_maior_idade\decisao_maior_idade\obj\Debug\decisao_maior_idade.exe
+C:\Users\to060\Desktop\Projetos\decisao_maior_idade\decisao_maior_idade\obj\Debug\decisao_maior_idade.pdb
